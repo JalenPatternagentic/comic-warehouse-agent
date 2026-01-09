@@ -1,0 +1,60 @@
+# Environment variables (NEVER commit these)
+.env
+.env.*
+*.key
+*credentials*.json
+service-account*.json
+
+# SQLite database
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Logs
+*.log
+upload_progress.json
+
+# Comic images (too large for git)
+sample_comics/
+*.jpg
+*.jpeg
+*.png
+
+# Token files
+ebay_token.json
+ebay_token.txt
+token*.json
+.ebay_token_cache
+
+# Progress/state files
+processing_progress.json
+upload_progress.json
+
+# Data exports
+*.xlsx
+*.csv
+
+# Log files
+*.log
+rename_log.txt
+
+# Temporary files
+*.tmp
+*.bak
